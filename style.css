@@ -1,0 +1,41 @@
+  *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        body{
+            width: 100%;
+            height: 100%;
+        }
+        header{
+            background-color: brown;
+            height: 5rem;
+            display: flex;
+            justify-content:space-between;
+            padding: 30px;
+            color: white;
+            font-size: 22px;
+        }
+        .numberOfContainer{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 60rem;
+            margin: 30px auto;
+        }
+        .circle{
+            cursor: pointer;
+            width: 60px;
+            height: 60px;
+            background-color: rgba(255, 0, 0, 0.603);
+            border-radius: 50%;
+            display: grid;
+            font-size: 31px;
+            border: 2px solid gray;
+            box-shadow: 5px 4px 8px rgb(198, 116, 116);
+            place-content: center;
+
+        }
